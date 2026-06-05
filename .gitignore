@@ -1,0 +1,13 @@
+venv/
+.env
+__pycache__/
+*.pyc
+reports/
+.cursor/
+.vscode/
+
+# Локальные заметки (не публикуются на GitHub)
+JSON_И_ПОГОДА.md
+ПУНКТ_2_ЦЕПОЧКА_ВЫЗОВОВ.md
+PROJECT_CONTEXT.md
+TODO.md
